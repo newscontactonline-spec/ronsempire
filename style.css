@@ -1,0 +1,25 @@
+body {
+    font-family: Arial;
+    display:flex;
+    flex-wrap:wrap;
+}
+
+#jocCuSticle {
+    height:350px;
+    width:700px;
+    position:relative;
+    border-radius:7px;
+    border-width:1px;
+    border-color:black;
+    border-style:solid;
+    background-color:white;
+    flex-basis:100%;
+}
+
+.sticla {
+    position: absolute;
+    height: 70px;
+    width: 25px;
+    cursor: pointer;
+    background-color:transparent;
+}
